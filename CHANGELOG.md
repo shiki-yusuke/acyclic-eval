@@ -6,8 +6,10 @@ deprecation period.
 
 ## Unreleased
 
+## 0.3.0
+
 - End support for Node.js 18 and 20. The npm package declares
-  `engines.node` as `>=22.12.0`.
+  `engines.node` as `>=22.12.0`. The library and CLI API are unchanged.
 
 ## 0.2.1
 
