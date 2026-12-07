@@ -36,7 +36,7 @@ corpus + MutationOperator ──generate──> manifest + artifacts
 
 ## Quick start
 
-npm パッケージは Node.js 18 以降で動作します。利用時は、サポート中の LTS
+npm パッケージには Node.js 22.12.0 以降が必要です。利用時は、サポート中の LTS
 （22・24・26 系）に最新のセキュリティ更新を適用してください。
 
 ```bash

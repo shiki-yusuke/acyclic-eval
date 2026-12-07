@@ -6,7 +6,7 @@ consults the judge under test.
 [![CI](https://github.com/shiki-yusuke/acyclic-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/shiki-yusuke/acyclic-eval/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/acyclic-eval.svg)](https://www.npmjs.com/package/acyclic-eval)
 [![license](https://img.shields.io/npm/l/acyclic-eval.svg)](./LICENSE)
-[![Node.js >=18](https://img.shields.io/node/v/acyclic-eval.svg)](./package.json)
+[![Node.js](https://img.shields.io/node/v/acyclic-eval.svg)](./package.json)
 
 <!-- docs-sync: 2026-08-01 -->
 
@@ -46,7 +46,7 @@ calling the Judge again.
 
 ## Quick start
 
-The npm package runs on Node.js 18 or later. Use a supported LTS release
+The npm package requires Node.js 22.12.0 or later. Use a supported LTS release
 (22, 24, or 26) with its latest security patches.
 
 ```bash

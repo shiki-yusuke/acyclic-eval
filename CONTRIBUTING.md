@@ -1,8 +1,8 @@
 # Contributing to acyclic-eval
 
-The published package runs on Node.js 18 or later. Use a patched Node.js
-22, 24, or 26 LTS release to develop and run tests. CI also checks the
-installed package on Node.js 18 for runtime compatibility.
+The npm package requires Node.js 22.12.0 or later. Use the latest patch of
+Node.js 22, 24, or 26 to develop and run tests. CI also checks the installed
+package on Node.js 22.12.0.
 
 ## Setup
 

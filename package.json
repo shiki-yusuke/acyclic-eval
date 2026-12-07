@@ -25,7 +25,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "bin": {
     "acyclic-eval": "dist/src/cli.js"
@@ -48,7 +48,6 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "typecheck:node18": "tsc --noEmit -p tsconfig.build.json --typeRoots ./node_modules/@node18-compat --types node --skipLibCheck false",
     "test": "npm run typecheck && vitest run --dir test",
     "test:watch": "vitest --dir test",
     "example": "npm run build && node dist/examples/toy/run.js",
@@ -58,8 +57,7 @@
     "prepublishOnly": "npm run typecheck && npm run test && npm run build && npm run check:docs && npm run verify:package"
   },
   "devDependencies": {
-    "@node18-compat/node": "npm:@types/node@18.19.130",
-    "@types/node": "^26.6.6",
+    "@types/node": "^22.12.0",
     "typescript": "^7.0.2",
     "vitest": "5.1.1"
   }

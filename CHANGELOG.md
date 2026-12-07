@@ -4,6 +4,11 @@ All notable changes to acyclic-eval are documented here. This project is
 pre-1.0; breaking changes between minor releases may occur without a
 deprecation period.
 
+## Unreleased
+
+- End support for Node.js 18 and 20. The npm package declares
+  `engines.node` as `>=22.12.0`.
+
 ## 0.2.1
 
 - For each case with a failed comparison, `score()` reports the actual value

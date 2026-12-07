@@ -32,8 +32,8 @@ jobs:
       - if: matrix.node == '22'
         run: npm run verify:package
 
-  runtime-node18:
-    name: Node 18 packaged runtime smoke
+  runtime-minimum-node:
+    name: packaged runtime smoke on minimum Node
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -42,7 +42,6 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - run: npm run typecheck:node18
       - run: npm run build
       - name: Pack candidate
         shell: bash
@@ -53,12 +52,12 @@ jobs:
           echo "TARBALL_PATH=$RUNNER_TEMP/acyclic-eval-package/$TARBALL_NAME" >> "$GITHUB_ENV"
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: "18"
-      - name: Install and smoke-test tarball on Node 18
+          node-version: "22.12.0"
+      - name: Install and smoke-test tarball on minimum Node
         shell: bash
         run: |
           set -euo pipefail
-          SMOKE_DIR="$RUNNER_TEMP/acyclic-eval-node18-smoke"
+          SMOKE_DIR="$RUNNER_TEMP/acyclic-eval-minimum-node-smoke"
           mkdir -p "$SMOKE_DIR"
           cd "$SMOKE_DIR"
           npm init -y
