@@ -5,8 +5,8 @@ updates:
     schedule:
       interval: weekly
     ignore:
-      # The compatibility check tracks the published Node.js 18 runtime.
-      - dependency-name: "@node18-compat/node"
+      # Keep the Node.js types on the minimum supported major version.
+      - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
     groups:
       npm-dependencies:
